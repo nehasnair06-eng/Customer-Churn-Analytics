@@ -1,0 +1,14 @@
+Feature,Importance
+numerical__Age,0.2731934436526091
+numerical__NumOfProducts,0.14645628688594015
+numerical__Balance,0.13541094006293006
+numerical__EstimatedSalary,0.12082872198781824
+numerical__CreditScore,0.1171485823069143
+numerical__Tenure,0.07321010199575669
+numerical__IsActiveMember,0.04110752592729615
+categorical__Geography_Germany,0.030097443521302086
+numerical__HasCrCard,0.01574185210608424
+categorical__Geography_France,0.014130482076743948
+categorical__Gender_Female,0.011662217972757844
+categorical__Gender_Male,0.011277152698877965
+categorical__Geography_Spain,0.009735248804969197
